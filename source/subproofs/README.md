@@ -26,6 +26,33 @@ The [initial reviewed chart](baseline.svg) and [baseline report](baseline.md)
 are checked-in snapshots, not continuously overwritten. The Actions artifacts
 are the refreshed outputs.
 
+### OpenAI submission versions
+
+The comparison retains separate **OpenAI (Oct 2026)** and **OpenAI (Nov 2026)**
+rows. The November row covers the
+[4 November pure Yang–Mills submission](https://github.com/yang-mills-group/OpenAI-YM-20261104),
+the newest pure-YM formal submission in the
+[group's submission index](https://github.com/yang-mills-group/submissions)
+as checked on 29 November 2026. The QCD/chiral submissions and informal
+manuscript are different entries in that index.
+
+In `latest` mode the November row tracks `main`; in `reviewed` mode it uses
+`c1bb5a5566b2bad9d593980d470439f815895317`. Its package root is `lean/`.
+The census includes the project libraries, top-level bridges and both
+Comparator solutions; it omits the two deliberately incomplete Comparator
+challenge templates. The existing test/check/audit exclusions still apply,
+and imports outside the selected corpus remain recorded in JSON.
+
+The November mapping includes the public existence assembly and the
+all-orders perturbative correlation/OPE matching proof. The UV, OPE and
+stress cells share the Matching proof's import closure, so their counts
+overlap substantially. Matching includes existence on its selected hierarchy;
+the separate Existence comparator uses its own construction.
+The [published review](https://github.com/yang-mills-group/submissions/tree/main/reviews/openai-20261104)
+records formal checks while leaving scientific validation of the perturbative
+reference for human review. The stress row remains partial against the broader
+ym-lean requirements, and the physical mass gap remains open (a blank cell).
+
 ### Private DyadicYM source
 
 `alxwest/ym` is private. The workflow's default GITHUB_TOKEN cannot read it.
@@ -80,7 +107,7 @@ slightly from earlier inventories or `#print axioms` counts. Source
 transitive axiom audit. No external Lean code, scripts, build hooks, or
 repository workflows are executed.
 
-The registry records 18 previously surveyed frameworks and 15 comparable
+The registry records 19 framework/submission entries and 15 comparable
 subproofs (including OPE and stress/Ward/trace), with mappings to the
 requirement IDs in [requirements.json](../requirements.json). This map is
 interpretive: a completed scoped subproof does not discharge the referenced

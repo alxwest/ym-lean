@@ -33,6 +33,8 @@ Yang–Mills formalisation projects against a shared requirement map. See the
 [baseline tables](source/subproofs/baseline.md), or run the
 [comparison workflow](https://github.com/alxwest/ym-lean/actions/workflows/subproof-comparison.yml)
 to refresh the declaration counts. The census is not a proof acceptance result.
+The current registry includes separate October and November 2026 OpenAI rows;
+the November row adds the 4 November existence and perturbative-matching submission.
 
 ## 1. What is the mathematical problem?
 

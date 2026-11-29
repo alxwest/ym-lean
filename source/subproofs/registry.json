@@ -232,7 +232,7 @@
     },
     {
       "id": "OpenAI",
-      "label": "OpenAI",
+      "label": "OpenAI (Oct 2026)",
       "repository": "yang-mills-group/OpenAI-YM-20261028",
       "ref": "HEAD",
       "reviewed_revision": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
@@ -347,6 +347,151 @@
             "TraceBridge.lean"
           ],
           "note": "Constructed centered stress trace; broader ym-lean stress conditions not certified."
+        }
+      }
+    },
+    {
+      "id": "OpenAINovember",
+      "label": "OpenAI (Nov 2026)",
+      "repository": "yang-mills-group/OpenAI-YM-20261104",
+      "ref": "refs/heads/main",
+      "reviewed_revision": "c1bb5a5566b2bad9d593980d470439f815895317",
+      "reviewed_on": "2026-11-29",
+      "review_evidence": "README.md",
+      "scope": "November 4 Wilson Yang–Mills existence and all-orders perturbative correlation/OPE matching for compact matrix gauge groups with simple Lie algebra. Matching includes existence on its selected hierarchy; the separate Existence comparator uses its own construction. Scoped formal results, not exact ym-lean equivalence, scientific endorsement of the MS-bar reference, or a physical mass-gap proof.",
+      "packages": [
+        {
+          "root": "lean",
+          "include": [
+            "YM/**/*.lean",
+            "YangMills/**/*.lean",
+            "Solution/**/*.lean",
+            "Comparators/*/Solution.lean",
+            "FormalConversion.lean",
+            "MSConversion.lean",
+            "MSFormalSeries.lean",
+            "MSGradeProjection.lean",
+            "MSNumericalAdjustment.lean",
+            "MSOrdinaryOPE.lean",
+            "MSPositionCubic.lean",
+            "MSPositionFrame.lean",
+            "MSPositionLabels.lean",
+            "MSPositionPrescription.lean",
+            "MSPositionScreens.lean",
+            "MSReference.lean",
+            "MSScalarInverse.lean",
+            "MSScalarReverse.lean",
+            "MaxwellBridge.lean",
+            "TraceBridge.lean",
+            "WardBridge.lean"
+          ]
+        }
+      ],
+      "cells": {
+        "gibbs": {
+          "status": "complete",
+          "roots": [
+            "lean/YM/Wilson/Symmetry.lean"
+          ]
+        },
+        "reflection": {
+          "status": "complete",
+          "roots": [
+            "lean/YM/Slice/Reflection.lean"
+          ]
+        },
+        "compactness": {
+          "status": "complete",
+          "roots": [
+            "lean/YM/Extraction/Simultaneous.lean"
+          ]
+        },
+        "hilbert": {
+          "status": "complete",
+          "roots": [
+            "lean/YM/Hilbert/Kolmogorov.lean"
+          ]
+        },
+        "semigroup": {
+          "status": "complete",
+          "roots": [
+            "lean/YM/OS/Dynamics.lean"
+          ]
+        },
+        "generator": {
+          "status": "complete",
+          "roots": [
+            "lean/YM/Spectral/Frequencies.lean",
+            "lean/YM/Spectral/Projection.lean"
+          ]
+        },
+        "continuum": {
+          "status": "complete",
+          "roots": [
+            "lean/YM/Independent/ConstructionRun.lean",
+            "lean/Comparators/Existence/Solution.lean"
+          ],
+          "note": "Completion under the released November jointExistence criterion, not exact ym-lean."
+        },
+        "excitation": {
+          "status": "complete",
+          "roots": [
+            "lean/TraceBridge.lean",
+            "lean/YM/Independent/Core.lean"
+          ]
+        },
+        "continuum-os": {
+          "status": "complete",
+          "roots": [
+            "lean/YM/Extraction/Harvest.lean",
+            "lean/YM/EveryPhase/Pack.lean",
+            "lean/YM/Independent/ConstructionRun.lean",
+            "lean/Comparators/Existence/Solution.lean"
+          ]
+        },
+        "wightman": {
+          "status": "complete",
+          "roots": [
+            "lean/YangMills/WilsonProof/NativeSupport/HierarchyBridge.lean",
+            "lean/Solution/PhaseReconstruction.lean",
+            "lean/YM/EveryPhase/Extension.lean",
+            "lean/YM/Independent/ConstructionRun.lean"
+          ]
+        },
+        "uv": {
+          "status": "complete",
+          "roots": [
+            "lean/YM/Pert/Asymptotics/RawAxis.lean",
+            "lean/Comparators/Matching/Solution.lean"
+          ],
+          "note": "Adds arbitrary finite-order correlation and OPE remainder bounds against the prescribed MS-bar reference on the matching run. Human identification of that reference with conventional perturbation theory remains open; no convergence of the perturbative series is asserted."
+        },
+        "finite-gap": {
+          "status": "open",
+          "roots": [],
+          "note": "No finite-gap/correlation-decay subproof is assessed in this entry."
+        },
+        "physical-gap": {
+          "status": "open",
+          "roots": [],
+          "note": "The submission explicitly does not prove a physical mass gap."
+        },
+        "ope": {
+          "status": "complete",
+          "roots": [
+            "lean/Solution/OPECoefficients.lean",
+            "lean/Comparators/Matching/Solution.lean"
+          ],
+          "note": "Separated ordinary OPE with full output-cutoff and all-orders matching on the selected hierarchy. UV, OPE and stress share the Matching proof closure; counts overlap and must not be added."
+        },
+        "stress": {
+          "status": "partial",
+          "roots": [
+            "lean/WardBridge.lean",
+            "lean/TraceBridge.lean",
+            "lean/Comparators/Matching/Solution.lean"
+          ],
+          "note": "Conserved stress, Ward identities, trace test and matched stress series; exact ym-lean charge/generator and trace-anomaly identities are not certified."
         }
       }
     },
