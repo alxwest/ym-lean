@@ -496,6 +496,135 @@
       }
     },
     {
+      "id": "OpenAIQCDNovember",
+      "label": "OpenAI QCD (Nov 2026)",
+      "repository": "yang-mills-group/OpenAI-QCD-20261104",
+      "ref": "refs/heads/main",
+      "reviewed_revision": "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7",
+      "reviewed_on": "2026-11-30",
+      "review_evidence": "proof/YM/Plata/Massive.lean",
+      "scope": "November 4 massive QCD submission: SU(3) with six fundamental Dirac fermions in four spacetime dimensions, Wilsonian window calibration and same-regulator continuum construction, phase selection and real-time reconstruction. Includes earlier pure-Wilson sources; scoped mathematical components only, not a pure Yang–Mills existence or mass-gap result. Source-level assessment, no independent build or Comparator rerun. Final assembly is shared by several cells; their counts overlap.",
+      "packages": [
+        {
+          "root": "proof",
+          "include": [
+            "YM/**/*.lean"
+          ]
+        }
+      ],
+      "cells": {
+        "gibbs": {
+          "status": "complete",
+          "roots": [
+            "proof/YM/Wilson/Law.lean",
+            "proof/YM/Wilson/Symmetry.lean"
+          ],
+          "note": "Pure Wilson gauge law and gauge/symmetry invariance carried in this source distribution; not a claim that the massive fermion functional is a positive classical Gibbs law."
+        },
+        "reflection": {
+          "status": "complete",
+          "roots": [
+            "proof/YM/Slice/Reflection.lean",
+            "proof/YM/QCD/RP/Positive.lean"
+          ],
+          "note": "Pure Wilson reflected_positive, plus graded QCD link reflection positivity under the stated matching, partition and support conditions."
+        },
+        "compactness": {
+          "status": "complete",
+          "roots": [
+            "proof/YM/Extraction/Simultaneous.lean"
+          ],
+          "note": "Countable simultaneous compact subsequence extraction; compactness inputs remain explicit."
+        },
+        "hilbert": {
+          "status": "complete",
+          "roots": [
+            "proof/YM/Hilbert/Kolmogorov.lean",
+            "proof/YM/MassiveBridge/Flow.lean"
+          ],
+          "note": "Positive-kernel Gram completion and graded QCD Schwinger Hilbert-space construction."
+        },
+        "semigroup": {
+          "status": "complete",
+          "roots": [
+            "proof/YM/OS/Dynamics.lean",
+            "proof/YM/MassiveBridge/Flow.lean"
+          ],
+          "note": "Strongly continuous positive-time contraction semigroup for the stated hierarchy; massive assembly supplies its own Euclidean input."
+        },
+        "generator": {
+          "status": "complete",
+          "roots": [
+            "proof/YM/Spectral/Frequencies.lean",
+            "proof/YM/Spectral/Projection.lean",
+            "proof/YM/Plata/Massive.lean"
+          ],
+          "note": "QCD reconstruction supplies translation PVM, forward-cone spectral support and vacuum; this is not a positive gap."
+        },
+        "continuum": {
+          "status": "partial",
+          "roots": [
+            "proof/YM/Plata/Massive.lean"
+          ],
+          "note": "The submitted Goal constructs a continuum QCD hierarchy with matter on the same scaling path. This is substantive related work, not a pure-YM scalar limit."
+        },
+        "excitation": {
+          "status": "partial",
+          "roots": [
+            "proof/YM/Plata/Massive.lean"
+          ],
+          "note": "Nontrivial stress, nonzero translation and mass/PCAC conditions in the massive QCD target; not a certified pure-YM surviving physical excitation or particle mass."
+        },
+        "continuum-os": {
+          "status": "complete",
+          "roots": [
+            "proof/YM/Plata/Massive.lean"
+          ],
+          "note": "Scoped to QCD: Euclidean symmetry, graded exchange and reflection positivity on the prescribed separated configurations, including the vacuum decomposition. No pure-YM identification or contact extension asserted."
+        },
+        "wightman": {
+          "status": "complete",
+          "roots": [
+            "proof/YM/Plata/Massive.lean"
+          ],
+          "note": "Scoped to massive QCD: Vacua.Decomposes supplies a chosen and almost-everywhere phase reconstruction with positive metric, forward spectrum and real-time continuation. The target uses separated Euclidean inputs; no contact prescription."
+        },
+        "uv": {
+          "status": "partial",
+          "roots": [
+            "proof/YM/Plata/Massive.lean"
+          ],
+          "note": "The massive QCD Path requires positive betaSlope and asymptotic logarithmic running with six fermions, and a stiffness window. Different beta coefficient and calibration from pure YM; not the pure-YM UV target."
+        },
+        "finite-gap": {
+          "status": "open",
+          "roots": [],
+          "note": "No comparable finite gap or correlation-decay theorem assessed."
+        },
+        "physical-gap": {
+          "status": "open",
+          "roots": [],
+          "note": "The submitted target explicitly excludes particle masses, spectral gap and confinement. Positive fitted mass parameters do not imply a physical spectral gap."
+        },
+        "ope": {
+          "status": "partial",
+          "roots": [
+            "proof/YM/OPE/Log/Moderate.lean",
+            "proof/YM/Massive/Target/Wick.lean",
+            "proof/YM/Plata/Massive.lean"
+          ],
+          "note": "Composite label system, free-reference comparison and separated-marker estimates; not a certified pure-YM operator product expansion with full output cutoffs."
+        },
+        "stress": {
+          "status": "partial",
+          "roots": [
+            "proof/YM/Plata/Massive.lean"
+          ],
+          "note": "Submitted QCD TheoryAt includes conserved nontrivial stress, uniqueness, Ward relations and local translation charge action; not the full pure-YM stress/trace-anomaly requirement."
+        }
+      }
+    },
+    {
       "id": "DyadicYM",
       "label": "DyadicYM",
       "repository": "alxwest/ym",

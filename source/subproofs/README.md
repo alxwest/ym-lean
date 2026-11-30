@@ -28,13 +28,14 @@ are the refreshed outputs.
 
 ### OpenAI submission versions
 
-The comparison retains separate **OpenAI (Oct 2026)** and **OpenAI (Nov 2026)**
-rows. The November row covers the
+The comparison retains separate **OpenAI (Oct 2026)**, **OpenAI (Nov 2026)**
+and **OpenAI QCD (Nov 2026)** rows. The November row covers the
 [4 November pure Yang–Mills submission](https://github.com/yang-mills-group/OpenAI-YM-20261104),
 the newest pure-YM formal submission in the
 [group's submission index](https://github.com/yang-mills-group/submissions)
 as checked on 29 November 2026. The QCD/chiral submissions and informal
-manuscript are different entries in that index.
+manuscript are different entries in that index; only the massive QCD formal
+submission is included as an additional row here.
 
 In `latest` mode the November row tracks `main`; in `reviewed` mode it uses
 `c1bb5a5566b2bad9d593980d470439f815895317`. Its package root is `lean/`.
@@ -52,6 +53,26 @@ The [published review](https://github.com/yang-mills-group/submissions/tree/main
 records formal checks while leaving scientific validation of the perturbative
 reference for human review. The stress row remains partial against the broader
 ym-lean requirements, and the physical mass gap remains open (a blank cell).
+
+### November massive QCD submission
+
+The separate [OpenAI QCD (Nov 2026)](https://github.com/yang-mills-group/OpenAI-QCD-20261104/tree/main/proof/YM) row follows main in latest mode and pins
+`53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7` in reviewed mode.
+The corpus is exactly `proof/YM/**/*.lean` (package root `proof/`), excluding
+the frozen Comparator reference and challenge. The proof anchor is
+[`YM.Massive.interacting_six`](https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Plata/Massive.lean),
+whose target is four-dimensional SU(3) with six fundamental massive Dirac
+fermions, not pure Yang–Mills.
+
+The shared Wilson law, reflection, compactness and Hilbert/semigroup
+components are counted, as are the QCD-specific Euclidean and real-time
+reconstruction results in their stated scope. Pure-YM scalar continuum,
+excitation, UV, OPE and stress mappings remain partial. The finite gap and
+physical gap are open; fitted quark masses are not a spectral gap.
+Several cells use the final assembly import closure, so their counts
+overlap. The source-level classification is provisional; this census does
+not independently run Lean or Comparator. The existing pure-YM November
+row and the checked-in historical baseline are unchanged.
 
 ### Private DyadicYM source
 
@@ -107,7 +128,7 @@ slightly from earlier inventories or `#print axioms` counts. Source
 transitive axiom audit. No external Lean code, scripts, build hooks, or
 repository workflows are executed.
 
-The registry records 19 framework/submission entries and 15 comparable
+The registry records 20 framework/submission entries and 15 comparable
 subproofs (including OPE and stress/Ward/trace), with mappings to the
 requirement IDs in [requirements.json](../requirements.json). This map is
 interpretive: a completed scoped subproof does not discharge the referenced
