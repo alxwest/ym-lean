@@ -954,7 +954,7 @@
       "id": "WilsonLoopRG",
       "label": "Wilson Loop RG",
       "repository": "MathePhysics/4D_Wilson_Loop_RG",
-      "ref": "HEAD",
+      "ref": "refs/heads/main",
       "reviewed_revision": "a82aefbb07ff4fa1dd2e77ed8edaf7ec05547c04",
       "reviewed_on": "2026-11-25",
       "review_evidence": "README.md",
