@@ -2,10 +2,13 @@
   "schema_version": 1,
   "reference": "source/requirements.json",
   "method": "Scoped review plus lexical named source declaration import closures; not kernel certification.",
+  "review_policy": "Construction-independent review: four-dimensional refers to the physical continuum, not a cubic/hypercubic lattice. Route-dependent cells are optional construction evidence; absence alone is not a failure of the fixed target. Endpoint-related cells are scoped evidence, not automatic discharge of a full requirement. Native and direct-continuum routes need no Wilson lattice bridge. No statuses or declaration counts are proof acceptance decisions.",
   "areas": [
     {
       "id": "gibbs",
-      "label": "Finite gauge Gibbs law",
+      "label": "Finite / native gauge law",
+      "role": "route-dependent",
+      "review_guidance": "A gauge-compatible probability or expectation law when used. A Wilson/Gibbs/Haar measure is not universally required; a generic probability law alone is not Yang–Mills identification.",
       "requirement_ids": [
         "group",
         "ym-identification"
@@ -13,14 +16,18 @@
     },
     {
       "id": "reflection",
-      "label": "Lattice reflection positivity",
+      "label": "Reflection positivity",
+      "role": "route-dependent",
+      "review_guidance": "Reflection positivity for the chosen Euclidean construction, not necessarily on a lattice; direct Wightman proofs need not use this route.",
       "requirement_ids": [
         "qft-axioms"
       ]
     },
     {
       "id": "compactness",
-      "label": "Compactness / subsequences",
+      "label": "Compactness / convergence",
+      "role": "route-dependent",
+      "review_guidance": "Constructive limit or compactness tools where needed; a direct continuum construction can bypass subsequences.",
       "requirement_ids": [
         "qft-axioms",
         "spacetime"
@@ -29,6 +36,8 @@
     {
       "id": "hilbert",
       "label": "Positive-kernel Hilbert space",
+      "role": "route-dependent",
+      "review_guidance": "A positive-kernel construction is one route to the physical Hilbert space; direct construction is admissible.",
       "requirement_ids": [
         "qft-axioms"
       ]
@@ -36,6 +45,8 @@
     {
       "id": "semigroup",
       "label": "Positive-time semigroup",
+      "role": "route-dependent",
+      "review_guidance": "Semigroup construction or comparison if used; the actual physical time-translation generator remains required.",
       "requirement_ids": [
         "qft-axioms"
       ]
@@ -43,6 +54,8 @@
     {
       "id": "generator",
       "label": "Positive generator / spectrum",
+      "role": "endpoint-related",
+      "review_guidance": "Physical positive energy and spectral facts are required; an auxiliary or finite generator is only scoped evidence.",
       "requirement_ids": [
         "qft-axioms",
         "physical-gap"
@@ -50,7 +63,9 @@
     },
     {
       "id": "continuum",
-      "label": "Scalar continuum limit",
+      "label": "Continuum construction",
+      "role": "endpoint-related",
+      "review_guidance": "Establish the physical theory on full four-dimensional spacetime; no prescribed microscopic dimension, embedding or regulator.",
       "requirement_ids": [
         "spacetime",
         "ym-identification",
@@ -59,14 +74,18 @@
     },
     {
       "id": "excitation",
-      "label": "Surviving physical excitation",
+      "label": "Physical excitation",
+      "role": "endpoint-related",
+      "review_guidance": "Prove physical nontriviality; survival from a cutoff is relevant only if a cutoff is used.",
       "requirement_ids": [
         "nontrivial"
       ]
     },
     {
       "id": "continuum-os",
-      "label": "Continuum Euclidean symmetry / OS",
+      "label": "Continuum Euclidean / OS",
+      "role": "route-dependent",
+      "review_guidance": "Full continuum OS conditions for an OS route; direct Wightman construction is an alternative, not a deficiency.",
       "requirement_ids": [
         "qft-axioms",
         "spacetime"
@@ -74,7 +93,9 @@
     },
     {
       "id": "wightman",
-      "label": "Relativistic Wightman reconstruction",
+      "label": "Wightman theory",
+      "role": "endpoint-related",
+      "review_guidance": "The exact target uses fixed Wightman data; supply it directly or via a justified reconstruction.",
       "requirement_ids": [
         "qft-axioms",
         "spacetime"
@@ -82,7 +103,9 @@
     },
     {
       "id": "uv",
-      "label": "Asymptotic freedom / tuned coupling",
+      "label": "UV / asymptotic freedom",
+      "role": "endpoint-related",
+      "review_guidance": "Prove the required Yang–Mills short-distance matching; Wilson coupling tuning is only one possible route.",
       "requirement_ids": [
         "ultraviolet",
         "ym-identification"
@@ -90,7 +113,9 @@
     },
     {
       "id": "finite-gap",
-      "label": "Finite gap / correlation decay",
+      "label": "Prelimit gap / decay",
+      "role": "route-dependent",
+      "review_guidance": "Finite or prelimit estimates when needed; no requirement for a finite lattice gap if the physical gap is proved directly.",
       "requirement_ids": [
         "physical-gap"
       ]
@@ -98,6 +123,8 @@
     {
       "id": "physical-gap",
       "label": "Physical continuum mass gap",
+      "role": "endpoint-related",
+      "review_guidance": "Prove positive finite spectral mass of the same physical Hamiltonian for the required groups.",
       "requirement_ids": [
         "physical-gap",
         "universal-existence"
@@ -106,6 +133,8 @@
     {
       "id": "ope",
       "label": "Composite observables / OPE",
+      "role": "endpoint-related",
+      "review_guidance": "Prove the required same-theory gauge-invariant observables and OPE matching.",
       "requirement_ids": [
         "gauge-observables",
         "renormalized-filtration",
@@ -115,6 +144,8 @@
     {
       "id": "stress",
       "label": "Stress / Ward / trace",
+      "role": "endpoint-related",
+      "review_guidance": "Prove the fixed same-theory stress, Ward, trace and physical charge conditions.",
       "requirement_ids": [
         "stress-tensor",
         "ultraviolet"

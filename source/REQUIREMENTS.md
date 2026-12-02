@@ -29,6 +29,11 @@ source footnote's guidance without adding a mandatory classical/quantum bijectio
 | physical-gap | Its actual [Hamiltonian](GLOSSARY.md#operators-and-spectrum) has positive finite [spectral mass](GLOSSARY.md#operators-and-spectrum). | required | formalized |
 | universal-existence | All required properties are requested simultaneously for every allowed group. | required | formalized |
 
+## Regulator-independent construction
+
+The four-dimensional requirement concerns the physical continuum theory on R^4, not the microscopic regulator. No cubic or hypercubic lattice, periodic box, Wilson lattice action, finite Gibbs/Haar measure, lattice reflection positivity, or prescribed microscopic spacetime dimension is required by the fixed target. These are optional construction tools. A native graph, simplicial, dyadic, capture–release or direct continuum construction may be used instead, including emergent space and time, provided it proves every fixed same-theory endpoint obligation. Do not infer a requirement to construct or compare with a cubic lattice merely from a testbed, an integration, an import, a historical review or an empty comparison cell.
+See [statement policy](STATEMENT_POLICY.md#regulator-independence).
+
 ## How to interpret the status
 
 The target is [universe-polymorphic](GLOSSARY.md#reading-a-formalization). Proof submission, [kernel verification](GLOSSARY.md#reading-a-formalization) and external acceptance are

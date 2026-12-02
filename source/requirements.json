@@ -362,7 +362,7 @@
       "location": "Section 6.1, printed pp.7-8"
     },
     {
-      "description": "A particular periodic lattice, Wilson-character weight, normalized Haar regulator, and convergence route are optional proof constructions, not universal additional acceptance conditions.",
+      "description": "No microscopic lattice (cubic, hypercubic, periodic or otherwise), Wilson-character weight, finite Gibbs or normalized Haar regulator, lattice reflection positivity, imposed microscopic spacetime dimension, or particular convergence route is required. These are optional proof constructions, not universal additional acceptance conditions. Native graph, simplicial, dyadic, capture–release and direct continuum constructions are admissible in principle if they satisfy the same fixed physical continuum obligations.",
       "location": "Section 6.1 describes alternative proof methods; Section 4 specifies the target, not a regulator."
     },
     {

@@ -127,6 +127,7 @@ def text := "theorem fake : True"
             self.assertNotIn("#c62828", (Path(d)/"subproof-chart.svg").read_text())
             self.assertIn("P < Q", titles[1].text)
             self.assertIn("17", titles[1].text)
+            self.assertIn("No cubic lattice required", (Path(d)/"subproof-chart.svg").read_text())
 
     def test_open_cells_blank_in_markdown_but_counts_remain_in_csv(self):
         import csv
@@ -146,6 +147,8 @@ def text := "theorem fake : True"
                                 "union_declarations": 100016, "cells": cells}]}
         md = c.markdown(report)
         self.assertIn("| P | 🟢 17 |  |", md)
+        self.assertIn("Route-dependent cells are optional construction evidence", md)
+        self.assertIn("Role | Review guidance", md)
         self.assertNotIn("99,999", md)
         self.assertNotIn("🔴", md)
         with tempfile.TemporaryDirectory() as d:

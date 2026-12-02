@@ -14,6 +14,13 @@ the concrete relations of FilteredGeneratedCandidate.
 
 The source interpretation and presentation choices are reviewed separately;
 Lean kernel validity does not establish external mathematical acceptance.
+
+Regulator independence: the four-dimensional requirement is on the physical
+continuum QFT. No cubic/hypercubic lattice, Wilson action, finite Gibbs law or
+specific nonperturbative construction is imposed. A native discrete or direct
+continuum construction may supply the witnesses if it proves every fixed
+condition. `PeriodicLattice4` is an optional testbed, not a required bridge.
+See `source/STATEMENT_POLICY.md`.
 -/
 noncomputable section
 namespace YangMills

@@ -6,7 +6,7 @@ set_option backward.isDefEq.respectTransparency false
 set_option warningAsError true
 
 /-!
-# Four-dimensional periodic lattice gauge testbed
+# Optional four-dimensional periodic lattice gauge testbed
 
 The vertex set is (ℤ/(n+1)ℤ)^4. All four directions and their oriented
 elementary plaquettes are fixed here: the proof author cannot substitute an
@@ -16,10 +16,13 @@ Each link takes values in the *actual* group G, and plaquette holonomies use
 its noncommutative multiplication. Gauge invariance is inherited from the
 algebraic holonomy theorems.
 
-The lattice regulator is a necessary construction tool, not a continuum
-Yang--Mills identification or a mass-gap proof. The class-function weight
-must eventually be fixed from a justified representation, with a measure,
-renormalization and a proved four-dimensional continuum correspondence.
+This lattice regulator is one OPTIONAL construction tool, not a requirement of
+Jaffe--Witten or of `YangMillsExistenceAndMassGap`. The fixed four-dimensional
+geometry above applies only to this testbed. A proof using this particular route
+must justify the class-function weight, measure, renormalization and continuum
+correspondence; other routes need not construct or compare with this lattice.
+The required four-dimensional geometry is that of the physical continuum.
+See `source/STATEMENT_POLICY.md` and `source/requirements.json`.
 -/
 
 noncomputable section

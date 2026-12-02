@@ -325,14 +325,17 @@ def write_csv(report: dict, out: Path) -> None:
                             "framework": p["label"], "subproof": a["id"], "roots": ";".join(c["roots"])})
 
 
+CONSTRUCTION_POLICY = "Construction-independent review: four-dimensional refers to the physical continuum, not a cubic/hypercubic lattice. Route-dependent cells are optional construction evidence; absence alone is not a failure of the fixed target. Endpoint-related cells are scoped evidence, not automatic discharge of a full requirement. Native and direct-continuum routes need no Wilson lattice bridge. No statuses or declaration counts are proof acceptance decisions."
+
+
 def write_svg(report: dict, out: Path) -> None:
     areas, projects = report["areas"], report["projects"]
     left, col, row, top = 195, 116, 35, 120
-    width, height = left + len(areas)*col + 15, top + len(projects)*row + 55
+    width, height = left + len(areas)*col + 15, top + len(projects)*row + 70
     esc = lambda x: html.escape(str(x), quote=True)
     svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">',
            '<title id="title">Lean declaration count by Yang–Mills subproof</title>',
-           '<desc id="desc">All frameworks and all subproofs. Independent linear scale per column. Blank cells are open. Source closure counts are not proof certification.</desc>',
+           '<desc id="desc">All frameworks and all subproofs. Independent linear scale per column. Blank cells are open within scope, not mandatory construction steps. No cubic lattice is required. Source closure counts are not proof certification.</desc>',
            f'<rect width="{width}" height="{height}" fill="#fff"/>',
            '<g font-family="system-ui, sans-serif" fill="#172033">',
            '<text x="14" y="24" font-size="19" font-weight="700">Yang–Mills · Lean declaration count by subproof</text>',
@@ -382,7 +385,8 @@ def write_svg(report: dict, out: Path) -> None:
             if value:
                 svg.append(f'<rect x="{x+5}" y="{y+22}" width="{(col-12)*value/maxs[j]:.4f}" height="5" rx="2" fill="{color}"/>')
             svg.append('</g>')
-    svg += [f'<text x="14" y="{height-27}" font-size="11" fill="#475569">Blank = open; n/a = count unavailable; all underlying counts are retained in CSV/JSON. Shared imports can recur.</text>',
+    svg += [f'<text x="14" y="{height-42}" font-size="11" fill="#475569">No cubic lattice required. Route-dependent steps are optional; absence is not a target failure.</text>',
+            f'<text x="14" y="{height-27}" font-size="11" fill="#475569">Blank = open; n/a = count unavailable; all underlying counts are retained in CSV/JSON. Shared imports can recur.</text>',
             f'<text x="14" y="{height-12}" font-size="11" fill="#475569">Colours show the last assessed proof status; counts use the displayed source revision. Assessment revisions are recorded in report.md and report.json.</text>',
             '</g></svg>']
     (out / "subproof-chart.svg").write_text("\n".join(svg), encoding="utf-8")
@@ -392,6 +396,7 @@ def markdown(report: dict) -> str:
     lines = ["# Lean subproof comparison", "",
              f"Snapshot mode: **{report['mode']}** · Reference: `{report['reference_revision']}`", "",
              "Counts are named source declarations in selected project-local import closures, not exact theorem dependencies. Colours show the last assessed proof status, not a fresh kernel or Clay verdict. Counts use the fetched revision; the status assessment revision is recorded separately. Shared dependencies may recur. Blank subproof cells mean open; n/a means count unavailable. Open-cell counts remain in CSV/JSON.", "",
+             report.get("review_policy", CONSTRUCTION_POLICY), "",
              "| Framework | Source modules | Source declarations | Union of selected closures | Count revision | Status revision | Count data |",
              "|---|---:|---:|---:|---|---|---|"]
     def f(n):
@@ -418,9 +423,9 @@ def markdown(report: dict) -> str:
                 value = "n/a" if c.get("count_status") == "unavailable" else f(c["declarations"])
                 return f"{icons[c['status']]} {value}"
             lines.append("| " + p["label"] + " | " + " | ".join(cell_text(c) for c in cells) + " |")
-    lines += ["", "## Specification crosswalk", "", "| Subproof | source/requirements.json IDs |", "|---|---|"]
+    lines += ["", "## Specification crosswalk", "", "| Subproof | source/requirements.json IDs | Role | Review guidance |", "|---|---|---|---|"]
     for a in report["areas"]:
-        lines.append(f"| {a['label']} | {', '.join(a['requirement_ids'])} |")
+        lines.append(f"| {a['label']} | {', '.join(a['requirement_ids'])} | {a.get('role', 'scoped evidence')} | {a.get('review_guidance', '')} |")
     lines += ["", "## Scope and review evidence", "",
               "🟢 Complete · 🟡 Partial · 🟣 Conditional · Blank = open", ""]
     for p in report["projects"]:
@@ -463,6 +468,7 @@ def main() -> int:
               "reference_revision": run_git("rev-parse", "HEAD", cwd=ROOT).strip(),
               "registry_sha256": hashlib.sha256(args.registry.read_bytes()).hexdigest(),
               "requirements_sha256": hashlib.sha256((ROOT/"source/requirements.json").read_bytes()).hexdigest(),
+              "review_policy": registry.get("review_policy", CONSTRUCTION_POLICY),
               "areas": registry["areas"], "projects": projects}
     args.output.mkdir(parents=True, exist_ok=True)
     (args.output/"report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")

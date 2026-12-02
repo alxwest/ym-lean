@@ -105,6 +105,18 @@ python3 scripts/compare_subproofs.py --mode reviewed \
   --local-sources /path/to/checkouts --output subproof-report
 ```
 
+## Construction-independent review
+
+Construction-independent review: four-dimensional refers to the physical continuum, not a cubic/hypercubic lattice. Route-dependent cells are optional construction evidence; absence alone is not a failure of the fixed target. Endpoint-related cells are scoped evidence, not automatic discharge of a full requirement. Native and direct-continuum routes need no Wilson lattice bridge. No statuses or declaration counts are proof acceptance decisions.
+
+The registry records a role and review guidance for each area. Preserve scoped
+results and existing reviewed statuses when relabelling: a finite lattice theorem
+is not thereby promoted to a native or continuum theorem. An open cell is not an
+assertion that a framework must implement that route; the census does not define
+a mandatory dependency graph or completion percentage. In particular, a native
+CR construction may establish the physical QFT with emergent spacetime without
+constructing a cubic lattice. See [statement policy](../STATEMENT_POLICY.md#regulator-independence).
+
 ## Metric and review policy
 
 Each cell is the lexical count of **named source declarations** (theorems,

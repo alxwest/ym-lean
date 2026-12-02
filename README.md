@@ -9,6 +9,9 @@ AI-assisted assessments. No independent human expert validation is documented.
 Whether the combined definitions are too weak or too strong remains a question
 for mathematical review.
 
+**Regulator-independent construction.** The four-dimensional requirement concerns the physical continuum theory on R^4, not the microscopic regulator. No cubic or hypercubic lattice, periodic box, Wilson lattice action, finite Gibbs/Haar measure, lattice reflection positivity, or prescribed microscopic spacetime dimension is required by the fixed target. These are optional construction tools. A native graph, simplicial, dyadic, capture–release or direct continuum construction may be used instead, including emergent space and time, provided it proves every fixed same-theory endpoint obligation. Do not infer a requirement to construct or compare with a cubic lattice merely from a testbed, an integration, an import, a historical review or an empty comparison cell.
+See [statement policy](source/STATEMENT_POLICY.md#regulator-independence) and [agent instructions](AGENTS.md).
+
 AI agents contributed substantially to the formulation and implementation;
 see the [AI disclosure](#6-ai-disclosure) for their role and the limits of review.
 
@@ -33,6 +36,9 @@ Yang–Mills formalisation projects against a shared requirement map. See the
 [baseline tables](source/subproofs/baseline.md), or run the
 [comparison workflow](https://github.com/alxwest/ym-lean/actions/workflows/subproof-comparison.yml)
 to refresh the declaration counts. The census is not a proof acceptance result.
+The historical baseline uses some lattice-oriented labels; those describe scoped
+construction components, not mandatory gates. The current registry and generated
+reports distinguish optional route components from endpoint-related evidence.
 The current registry includes separate October and November 2026 pure-YM OpenAI rows
 and a distinct November massive QCD row. The latter is a scoped comparison, not a
 pure Yang–Mills or physical mass-gap claim.

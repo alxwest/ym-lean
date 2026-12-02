@@ -43,6 +43,19 @@ Quantum operator relations and lower-degree mixing are allowed. Finite projectio
 for diagnosis do not replace the full Ward and CS identities. The glossary explains
 [gauge symmetry](GLOSSARY.md#graded-gauge-symmetry), [scale equations](GLOSSARY.md#scales-and-renormalization) and [OPE terminology](GLOSSARY.md#short-distance-products-and-contact-terms).
 
+## Regulator independence
+
+The four-dimensional requirement concerns the physical continuum theory on R^4, not the microscopic regulator. No cubic or hypercubic lattice, periodic box, Wilson lattice action, finite Gibbs/Haar measure, lattice reflection positivity, or prescribed microscopic spacetime dimension is required by the fixed target. These are optional construction tools. A native graph, simplicial, dyadic, capture–release or direct continuum construction may be used instead, including emergent space and time, provided it proves every fixed same-theory endpoint obligation. Do not infer a requirement to construct or compare with a cubic lattice merely from a testbed, an integration, an import, a historical review or an empty comparison cell.
+
+The Wightman presentation may be constructed directly or obtained through a
+justified OS reconstruction. A candidate need not use both construction routes.
+The fixed perturbative prescription determines the required Yang–Mills
+matching, not the nonperturbative regulator. A particular proof may need its
+own measure, compactness, reflection positivity, reconstruction or convergence
+lemmas, but these are not universal additional admission conditions. Identify
+missing endpoint obligations by the actual candidate field or theorem, not by
+the absence of a conventional lattice intermediate.
+
 ## What does the auxiliary prescription require?
 
 The [Gaussian](GLOSSARY.md#perturbative-calculations) prescription fixes perturbative predictions. Its justification uses the

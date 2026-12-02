@@ -14,7 +14,12 @@ renormalization, observables, UV/OPE and stress properties. Its complete
 source interpretation and necessary normalization/convention bridges are
 assessed internally in source/FINAL_FIDELITY_ARGUMENT.md. Witness constraints
 and unresolved external-review questions are mapped in source/WITNESS_AUDIT.md.
-These assessments do not establish fidelity to the prose source. The admitted fixed proposition
+These assessments do not establish fidelity to the prose source.
+The candidate is regulator-independent: it does not require a cubic or
+hypercubic lattice, Wilson lattice action, finite Gibbs law or imposed
+microscopic spacetime dimension. The physical continuum, actual-group matching
+and same-theory spectral/observable conditions are unchanged.
+The admitted fixed proposition
 is defined separately in YangMillsSpecification. No existence proof is
 supplied or assumed; external acceptance remains a separate question.
 

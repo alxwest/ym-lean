@@ -46,6 +46,10 @@ eigenstate, a particular nonperturbative construction, a classical/quantum bijec
 convergence of the perturbative series, or uniqueness of exact [beta](source/GLOSSARY.md#scales-and-renormalization)-function
 completions.
 
+**Regulator independence.** The four-dimensional requirement concerns the physical continuum theory on R^4, not the microscopic regulator. No cubic or hypercubic lattice, periodic box, Wilson lattice action, finite Gibbs/Haar measure, lattice reflection positivity, or prescribed microscopic spacetime dimension is required by the fixed target. These are optional construction tools. A native graph, simplicial, dyadic, capture–release or direct continuum construction may be used instead, including emergent space and time, provided it proves every fixed same-theory endpoint obligation. Do not infer a requirement to construct or compare with a cubic lattice merely from a testbed, an integration, an import, a historical review or an empty comparison cell.
+The comparison census does not add conditions to this contract. A proof must
+inhabit the exact closed target, regardless of its construction route.
+
 ## 3. What each checker mode establishes
 
 | Mode | Requirement and result |

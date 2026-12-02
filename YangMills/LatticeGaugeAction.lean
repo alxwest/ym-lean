@@ -14,7 +14,9 @@ weight are mathematically defined and gauge invariant.
 
 This layer deliberately does not choose a preferred representation/character,
 define a Yang--Mills continuum limit or claim the resulting lattice measure
-equals a quantum field theory. Those are essential missing proof obligations.
+equals a quantum field theory. Those are missing proof obligations IF this
+finite-action route is used to construct the physical theory. The route itself
+is optional; the fixed Yang--Mills target does not require a lattice action.
 -/
 
 noncomputable section
