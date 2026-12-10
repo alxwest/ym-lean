@@ -73,4 +73,47 @@ theorem original_witness_exact (S : FixedFlowSystem e) (mu nu : RenormalizationS
 #print axioms repaired_pair_trace
 #print axioms original_witness_exact
 
+
+
+/-- The coefficient of the scalar UV logarithm, determined by the same
+classical Lie algebra structure constant and actual coupling. -/
+def logWeight (e : ColorFrame I) (g : ℝ) (a b d : Fin G.dimension) : ℂ :=
+  (2 * (structureConstant e a b d : ℂ) * (g : ℂ) / (2 * Real.pi : ℂ)^4) *
+    (Real.pi^2 : ℂ)
+
+/-- Subtracting this explicit logarithm is sufficient for the one scalar
+row. This is a limit theorem, NOT a Ward-restored transport witness. -/
+theorem original_row_subtract_log_limit (S : FixedFlowSystem e)
+    (mu nu : RenormalizationScale) (g : ℝ)
+    (c : ContactAnomalyCoefficients G) (F : FullContactAnomaly G)
+    (h : ContactAnomalyTransportConditions (S.insertions mu.val g) c F nu)
+    (i : Fin 4) (a b d : Fin G.dimension) :
+    Tendsto (fun u : ℝ => c 1 u (fieldMonomial (.inl (.gauge i a)))
+        (gaugeAntighost i b d) 0 0 -
+      logWeight e g a b d * (Real.log (u/mu.val) : ℂ))
+      atTop (nhds (logWeight e g a b d * (Real.log (1/2) : ℂ))) := by
+  let k : ℂ := 2 * (structureConstant e a b d : ℂ) * (g : ℂ) / (2 * Real.pi : ℂ)^4
+  have hl := Complex.continuous_ofReal.continuousAt.tendsto.comp
+    (ContactScalar.trace_subtract_log_limit mu.val mu.property)
+  have hk : Tendsto (fun u : ℝ => k * ((ContactScalar.trace mu.val u -
+      Real.pi^2 * Real.log (u/mu.val) : ℝ) : ℂ)) atTop
+      (nhds (k * (Real.pi^2 * Real.log (1/2) : ℝ))) := tendsto_const_nhds.mul hl
+  have hend : k * ((Real.pi^2 * Real.log (1/2) : ℝ) : ℂ) =
+      logWeight e g a b d * (Real.log (1/2) : ℂ) := by
+    unfold logWeight
+    dsimp [k]
+    push_cast
+    ring
+  rw [hend] at hk
+  apply hk.congr'
+  filter_upwards [eventually_gt_atTop mu.val,eventually_gt_atTop nu.val] with u hmu hnu
+  rw [original_witness_coefficient_eq_repaired S mu nu g u hmu hnu c F h i a b d,
+    repaired_pair_trace e S.referenceScale mu g u hmu]
+  unfold logWeight
+  dsimp [k]
+  push_cast
+  ring
+
+#print axioms original_row_subtract_log_limit
+
 end YangMills.V2Review.ContactScalarBridge
