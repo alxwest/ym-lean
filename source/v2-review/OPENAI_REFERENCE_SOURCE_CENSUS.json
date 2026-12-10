@@ -1,0 +1,103 @@
+{
+  "pin": "c1bb5a5566b2bad9d593980d470439f815895317",
+  "source_modules": 37657,
+  "roots": {
+    "YangMills.PerturbativeMatching.Reference": {
+      "source_import_closure_including_root": 282,
+      "source_sha256_manifest": "b3a237316c29b20e0295d5b281b24394a6a7a5b70fbe333dea1bef3385fffa0f",
+      "lexically_flagged_modules": 0,
+      "wilson_named_modules": 4
+    },
+    "YangMills.PerturbativeMatching.GraphCoefficients": {
+      "source_import_closure_including_root": 258,
+      "source_sha256_manifest": "de729c8865c53a2155a5b56ebddebf84ddfa339892f5d151f970db50e780872f",
+      "lexically_flagged_modules": 0,
+      "wilson_named_modules": 3
+    },
+    "YangMills.PerturbativeMatching.Calibration": {
+      "source_import_closure_including_root": 83,
+      "source_sha256_manifest": "c0cc26a3fb83ed30f3aa2dc593564d0052bbcb51b3429b9646270e5c351da122",
+      "lexically_flagged_modules": 0,
+      "wilson_named_modules": 0
+    },
+    "YangMills.PerturbativeMatching.Correlations": {
+      "source_import_closure_including_root": 286,
+      "source_sha256_manifest": "b8194b79b3a97cf7e67dadfafa85c7895d6083e3d8fe6e7c8218e6acd059d0fa",
+      "lexically_flagged_modules": 0,
+      "wilson_named_modules": 4
+    },
+    "YangMills.PerturbativeMatching.OperatorProducts": {
+      "source_import_closure_including_root": 286,
+      "source_sha256_manifest": "6f600c6d3d7809e2134a1f9cfd51a1498b3056a4068d62d224ea42af5e06c769",
+      "lexically_flagged_modules": 0,
+      "wilson_named_modules": 4
+    },
+    "YangMills.PerturbativeMatching.WardIdentities": {
+      "source_import_closure_including_root": 9,
+      "source_sha256_manifest": "2b197589fff754740cdb5cdf6e76d3e6737935adffab46cb6212b577b401268f",
+      "lexically_flagged_modules": 0,
+      "wilson_named_modules": 1
+    },
+    "YangMills.WilsonProof.ReferenceElection": {
+      "source_import_closure_including_root": 37071,
+      "source_sha256_manifest": "369bdcbe0ccdb0761cc8ee25eed320a97022d633433ed1d3f54b9b67fd8f523b",
+      "lexically_flagged_modules": 375,
+      "wilson_named_modules": 13941
+    },
+    "YangMills.WilsonProof.NativeSupport.WilsonFlashScoredGroupReference": {
+      "source_import_closure_including_root": 37069,
+      "source_sha256_manifest": "f78604030450f7bd5a01b81bb1d0fb5ed7213126b8e8d3fcf532e5b4f8d43bef",
+      "lexically_flagged_modules": 375,
+      "wilson_named_modules": 13939
+    },
+    "YangMills.WilsonProof.NativeSupport.ContinuumConstruction.GroupOrdinaryTarget": {
+      "source_import_closure_including_root": 36702,
+      "source_sha256_manifest": "fa2bb92b0aab1d1385dd6382e399ecf00eae6d35aa6bbf957eb0c2b71fe65b51",
+      "lexically_flagged_modules": 374,
+      "wilson_named_modules": 13679
+    },
+    "YM.MS.Graphical.Panels": {
+      "source_import_closure_including_root": 170,
+      "source_sha256_manifest": "769091de92f38c0e3e7240ecb7b7b98efea3e3d80436fa06bda3ab5db297f983",
+      "lexically_flagged_modules": 0,
+      "wilson_named_modules": 3
+    },
+    "MSOrdinaryOPE": {
+      "source_import_closure_including_root": 4,
+      "source_sha256_manifest": "cb73c500fa082c9db570048fe9cfcd22079866b7f1f302b17a019467876883e9",
+      "lexically_flagged_modules": 0,
+      "wilson_named_modules": 0
+    },
+    "MSConversion": {
+      "source_import_closure_including_root": 14,
+      "source_sha256_manifest": "7c01041a2fa3fe084b381dd0ddfb88db73e6716bf73534057ed6e38ef10b9a4a",
+      "lexically_flagged_modules": 0,
+      "wilson_named_modules": 0
+    },
+    "MSNumericalAdjustment": {
+      "source_import_closure_including_root": 5,
+      "source_sha256_manifest": "af256989ebda4ac1418abd2256254ce664dd848cef7022b127b25c87cfd74b5f",
+      "lexically_flagged_modules": 0,
+      "wilson_named_modules": 0
+    },
+    "MSPositionPrescription": {
+      "source_import_closure_including_root": 8,
+      "source_sha256_manifest": "b7f008eaadbf708c0aaf6044b45c2c8fb1245361f3b28ec756581d4cfa94d0b8",
+      "lexically_flagged_modules": 0,
+      "wilson_named_modules": 0
+    },
+    "YangMills.MaxwellReference": {
+      "source_import_closure_including_root": 65,
+      "source_sha256_manifest": "fc9ad4b5c0fa4d2927a4faf53601ab4dd8e708f10f5db3615859841ce4251964",
+      "lexically_flagged_modules": 0,
+      "wilson_named_modules": 0
+    },
+    "YM.XSpace.Influence": {
+      "source_import_closure_including_root": 45,
+      "source_sha256_manifest": "f940816c20c5815d084cc472c2c179abc2f591eae4c1171466f776c34220cf5c",
+      "lexically_flagged_modules": 0,
+      "wilson_named_modules": 0
+    }
+  },
+  "union_modules": 37075
+}

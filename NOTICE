@@ -31,3 +31,9 @@ lean/FormalConversion.lean and proofs from lean/MSScalarInverse.lean and
 lean/MSScalarReverse.lean. The scalar algebra is isolated from the upstream
 gauge, Maxwell and Wilson constructions; the namespace and public theorem
 interface are changed. See the upstream LICENSE and NOTICE at that revision.
+YangMills/V2Review/OpenAIFormalMixing.lean adapts the Cauchy product,
+formal inverse, reparametrization and adjustment identities from
+lean/MSFormalSeries.lean at the same revision. The Maxwell-specific
+sector and grade projection are replaced by a general complex module
+and an externally specified target; the latter requires independent
+physical justification before use.
