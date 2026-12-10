@@ -23,3 +23,11 @@ Their provenance and scope are recorded in source/VERIFICATION_RECORD.md.
 Lean, Mathlib, other dependencies and external submission sources used by
 the optional ym-ymg integration retain their respective licenses and
 attribution notices.
+
+OpenAI Yang–Mills reference (Apache License, Version 2.0):
+https://github.com/yang-mills-group/OpenAI-YM-20261104/tree/c1bb5a5566b2bad9d593980d470439f815895317
+YangMills/V2Review/OpenAIFormalCoupling.lean adapts couplingPower from
+lean/FormalConversion.lean and proofs from lean/MSScalarInverse.lean and
+lean/MSScalarReverse.lean. The scalar algebra is isolated from the upstream
+gauge, Maxwell and Wilson constructions; the namespace and public theorem
+interface are changed. See the upstream LICENSE and NOTICE at that revision.
